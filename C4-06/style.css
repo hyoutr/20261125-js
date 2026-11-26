@@ -1,0 +1,51 @@
+/* ホバーして画像を変更する */
+.img-container {
+  width: 400px;
+  height: 300px;
+  background-image: url('https://images.unsplash.com/photo-1641273452435-f6bfebafa576?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3MzU0NTU3MjZ8&ixlib=rb-4.0.3&q=80&w=400');
+  background-size: cover;
+}
+.img-change {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity .3s ease;
+}
+.img-container:hover .img-change {
+  opacity: 0;
+}
+
+/* サムネイル画像を大きく表示 */
+.gallery {
+  display: flex;
+  gap: 1rem;
+}
+.gallery-main img {
+  width: 400px;
+  height: 500px;
+  object-fit: cover;
+}
+.gallery-thumbnail {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.gallery-thumbnail li {
+  margin-bottom: 1rem;
+}
+.gallery-thumbnail img {
+  width: 100px;
+  height: 80px;
+  object-fit: cover;
+}
+
+/* 基本スタイル */
+body {
+  padding: 1rem;
+}
+img {
+  display: block;
+}
+h2 {
+  margin-top: 3rem;
+}
